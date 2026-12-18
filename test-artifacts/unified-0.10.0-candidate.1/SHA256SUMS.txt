@@ -1,0 +1,2 @@
+b0f2242bf815f74585ecc12b32cf364f763d56fd9177315197c2eb25dba9f5f8  dsh-video-vision-0.10.0-candidate.1.tgz
+edb1406e9e5cec50f8cd71d016f0bc6e393758a53b54170fbfb87951229531ee  vv-legacy-exit-0.10.0-candidate.1-fix1.zip

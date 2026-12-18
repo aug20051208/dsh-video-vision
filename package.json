@@ -1,0 +1,76 @@
+{
+  "name": "@tests4gptplay/dsh-video-vision",
+  "version": "0.10.2-local.1",
+  "description": "Video Vision fork with scene-aware automatic frame sampling, a composer frame-preset button and manual fixed-frame input.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Tests4gptplay (upstream); aug20051208 (fork modifications)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aug20051208/dsh-video-vision.git"
+  },
+  "homepage": "https://github.com/aug20051208/dsh-video-vision#readme",
+  "bugs": {
+    "url": "https://github.com/aug20051208/dsh-video-vision/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "dsh-video-vision": "./bin/video-vision.mjs"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/",
+    "bin/",
+    "resources/",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "browser-session/protocol.cjs",
+    "browser-session/snapshot.cjs",
+    "browser-session/discovery.cjs",
+    "browser-session/platform/",
+    "browser-session/keyring-storage.cjs",
+    "browser-session/cdp-source.cjs",
+    "browser-session/cdp-session.cjs",
+    "SPONSOR.md",
+    "browser-session/playwright-source.cjs",
+    "browser-session/playwright-capture.cjs",
+    "browser-session/playwright-worker.cjs",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.2",
+    "@napi-rs/keyring": "^2.1.2",
+    "playwright-core": "1.64.0-alpha-1790635538000"
+  },
+  "scripts": {
+    "test": "node test/run-all.mjs",
+    "setup:resolver": "node bin/prepare.mjs"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

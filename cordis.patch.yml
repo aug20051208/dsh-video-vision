@@ -1,0 +1,3 @@
+- insert:
+    - id: video-vision
+      name: '@tests4gptplay/dsh-video-vision'
