@@ -56,11 +56,11 @@ Large-change frames are added for every content type; the preset only sets the b
 3. A **Frame · Standard** button appears to the right of **Vision** beside the composer.
 4. Send a local video path or a video link and ask the model to summarize the video with both visuals and audio. Long videos are returned in batches; when `sampling_plan.remaining > 0`, ask the model to continue.
 
-Tested with DSH `0.3.0-rc.3`. You can also clone this repository and add its local folder as a plugin.
+Tested with DSH `0.3.0-rc.3` and `0.3.0-rc.4`. You can also clone this repository, run `pnpm install` in the plugin directory, then add its local folder as a plugin.
 
 ## FAQ
 
-- **The Frame button is missing after installation.** Make sure the plugin is enabled and restart DSH if needed. This build has only been tested on DSH `0.3.0-rc.3` so far.
+- **The Frame button is missing, or the plugin shows “not running”.** Make sure the plugin is enabled. For a local-folder install, if it reports that `@deepseek-ai/schemastery` cannot be found, run `pnpm install` in that directory and re-enable the plugin or restart DSH.
 - **The first analysis takes a while.** The first pass makes a low-resolution scan of the video; long videos can take tens of seconds. Its result is cached, so later passes on the same video are much faster.
 - **I only want one segment.** Ask for that range in chat, for example “look at 1:20 to 2:00”. Explicit `timestamps` or `frames` use the original manual sampling path.
 - **The automatic classification is not ideal.** Try Detailed, or use Manual fixed count/explicit timestamps. Content classification is heuristic and may not fit every video.

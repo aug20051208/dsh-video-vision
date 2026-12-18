@@ -6,6 +6,7 @@
 - 新增按画面内容自动抽帧：本地低分辨率预扫描、按内容取基础间隔、对大幅变化补帧；单次最多 24 帧，长视频按批继续。
 - 手动固定帧数可在菜单项右侧直接输入，自动保存，范围 1–9999。
 - 抽帧档位保存在插件自己的偏好文件中，切换不重载 DSH 全局设置；界面支持中英文。
+- 适配 DSH 0.3.0-rc.4；本地目录安装需先在插件目录执行 `pnpm install`。
 
 ### English
 
@@ -13,6 +14,7 @@
 - Added content-aware automatic sampling with a low-resolution local prescan, base intervals, extra frames around large visual changes, a 24-frame batch limit and continuation metadata.
 - Added inline manual fixed-count input (1–9999), saved automatically.
 - Sampling preferences now live in a plugin-local file so switching doesn't reload DSH settings; UI copy is available in Chinese and English.
+- Added DSH 0.3.0-rc.4 compatibility; local-folder installs need `pnpm install` in the plugin directory first.
 
 ## 0.10.2 — 2026-11-10
 
